@@ -24,6 +24,8 @@ Dustin Schnelle
 
 [Testing Einstein's Face Movements](https://drive.google.com/drive/folders/1h2Fo9P5WAJxA0u72cZ2EpxWhd7532lCM?usp=sharing)
 
+[Final Einstein Videos](https://drive.google.com/drive/folders/1QpbkBU1122iabJgd61jcfaa1pQraJbep?usp=sharing)
+
 ### Links to Arduino Uno and Arduino Sensor Shield: ###
 [Arduino Uno](https://www.amazon.com/Elegoo-Board-ATmega328P-ATMEGA16U2-Arduino/dp/B01EWOE0UU/ref=sr_1_3?ie=UTF8&qid=1512787050&sr=8-3&keywords=arduino+uno) ($10.90)
 
