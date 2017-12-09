@@ -17,6 +17,11 @@ Dustin Schnelle
 
 [Right Arm Assembly Photos](https://drive.google.com/drive/folders/1StBYzB4QTSBrPzYvE6Wdy4zqbtlIPhA3?usp=sharing)
 
+### Video Documentation ###
+[Previous Team's Einstein Fuzzy Logic Control Video](https://www.youtube.com/watch?v=Ic8fPw8EWAc)
+
+[Movable Base Development Video](https://drive.google.com/drive/folders/1k6F25B_-egq-Ah5Y92fljusH86rU5uo7?usp=sharing)
+
 ### Links to Arduino Uno and Arduino Sensor Shield ###
 [Arduino Uno](https://www.amazon.com/Elegoo-Board-ATmega328P-ATMEGA16U2-Arduino/dp/B01EWOE0UU/ref=sr_1_3?ie=UTF8&qid=1512787050&sr=8-3&keywords=arduino+uno) ($10.90)
 
