@@ -10,14 +10,14 @@ Dustin Schnelle
 
 [Team 7 Frankenstein Monster Report (Fall 2016)](https://github.com/chroco/einstein_robot/blob/master/Previous%20Documentation/Team%207%20Frankenstein%20Monster.docx)
 
-### Photo Documentation: ###
+### Photo Documentation (Must use PSU email account to view): ###
 [Basic Arduino Photos](https://drive.google.com/drive/folders/1CPCGiDAIHnpmRU7WbHl2P8oIf8ucHvv2?usp=sharing)
 
 [DC Motor Driver Photos](https://drive.google.com/drive/folders/1E_KxfyZoocMo7cZF9XrsKldMRXbEu2EQ?usp=sharing)
 
 [Right Arm Assembly Photos](https://drive.google.com/drive/folders/1StBYzB4QTSBrPzYvE6Wdy4zqbtlIPhA3?usp=sharing)
 
-### Video Documentation: ###
+### Video Documentation (Must use PSU email account to view): ###
 [Previous Team's Einstein Fuzzy Logic Control Video](https://www.youtube.com/watch?v=Ic8fPw8EWAc)
 
 [Movable Base Development Video](https://drive.google.com/drive/folders/1k6F25B_-egq-Ah5Y92fljusH86rU5uo7?usp=sharing)
