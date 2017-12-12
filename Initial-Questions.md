@@ -6,4 +6,4 @@ Getting Started
 4. How should we improve the face design?
 5. Where is the rest of the code?
 6. Should we design a different arm?
-7. Are we doing quantum debate (please God no...)?
+7. Are we doing the quantum debate play?
